@@ -2,14 +2,11 @@
 
 [![Build and Deploy Presentation](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/actions/workflows/build-presentation.yaml)
 
-In this presentation, I introduce what is snapshot testing, why is it
-necessary, and its implementation in R in `{testthat}` package and its
-extensions.
+In this presentation, I introduce what snapshot testing is, why it is necessary, and its implementation in R in the `{testthat}` package and its extensions.
 
 <img src="media/logos_combined.webp" width="70%" alt="Logos Combined" />
 
-In particular, the presentation provides a detailed account of how these
-tests are valuable in testing:
+In particular, the presentation provides a detailed account of how these tests are valuable in testing:
 
 - text outputs
 - graphical outputs
@@ -19,60 +16,23 @@ tests are valuable in testing:
 Slides can be seen here:
 <https://www.indrapatil.com/intro-to-snapshot-testing/>
 
-## Development
+## Running locally
 
-This project uses R 4.6.2 or later (declared in `DESCRIPTION`), [Quarto](https://quarto.org/) for rendering slides, and [just](https://github.com/casey/just) as a command runner.
-
-### Prerequisites
-
-```bash
-# Install just (macOS)
-brew install just
-```
-
-### Setup
+Install [just](https://github.com/casey/just) (`brew install just` on macOS), then install the dependencies and preview the slides locally:
 
 ```bash
 just install
+just preview
 ```
 
-### Just Commands
+## Acknowledgements
 
-```bash
-just help     # Show all available commands
-just install  # Install R dependencies and Quarto extensions
-just sync     # Alias for install
-just update   # Update R dependencies
-just render   # Render slides to HTML
-just preview  # Start a live preview with auto-reload
-just open     # Alias for preview (live-reload dev server over localhost)
-just clean    # Remove generated files and caches
-just check    # Check the Quarto and R version setup
-just axe      # Preview with an Accessibility Report slide
-just          # Install dependencies and start live-reload preview
-```
+This deck draws on the documentation and ecosystem of [`{testthat}`](https://testthat.r-lib.org/), [`{vdiffr}`](https://vdiffr.r-lib.org/), and [`{shinytest2}`](https://rstudio.github.io/shinytest2/), as well as [Jest](https://jestjs.io/docs/snapshot-testing) snapshot testing docs. Package logos remain the property of their respective maintainers.
 
-`just axe` enables the opt-in `a11y` profile. It accepts preview options, for example `just axe --no-browser --port 8834`. Inspect slide and scroll views, including all fragments and tab panels. Run `just render` for the production deck, which excludes the audit payload and report.
+## Licence
 
-### Accessibility
-
-`just install` and the shared CI workflow install the latest
-[`quarto-revealjs-a11y`](https://github.com/mcanouil/quarto-revealjs-a11y) directly
-from upstream with `quarto add mcanouil/quarto-revealjs-a11y --no-prompt`.
-The extension handles browser zoom, slide isolation, focus indicators, link
-underlines, reduced motion, and screen-reader announcements.
-
-The `accessibility.html` helper handles scrollable code, slide-menu focus,
-and vertical-slide semantics. The extension's slide-menu patch and accessibility
-settings panel are disabled because they introduce ARIA and contrast failures.
-
-Use `just axe` to inspect slides, fragments, and menu panels in presentation and
-scroll views. Normal builds omit the axe checker.
+Repository-authored material is released under the [CC0 1.0 Universal](LICENSE) licence. Third-party logos keep their own licences and terms.
 
 ## Feedback
 
 Feedback and suggestions are welcome in [the issue tracker](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/issues).
-
-### Read aloud
-
-Requires Quarto 1.11.9 or newer. `just install` installs the [Read Aloud extension](https://github.com/IndrajeetPatil/quarto-read-aloud). Select the speaker icon to hear the current slide’s notes, or the stop icon to cancel. Changing slides also stops speech. Voice availability depends on your browser and operating system.
