@@ -37,7 +37,7 @@ author-meta: "Indrajeet Patil"
 date-meta: "2022-08-05"
 lang: "en"
 dir: "ltr"
-image: "media/social-media-card.webp"
+image: "media/social-media-card.png"
 image-alt: "Preview image for presentation about snapshot testing in R"
 canonical-url: "https://www.indrapatil.com/intro-to-snapshot-testing/"
 ---
@@ -1930,23 +1930,13 @@ And Happy Snapshotting! 😊
 
 ::: {style="text-align: center; font-size: 0.7em;"}
 
-Check out my other [slide decks](https://www.indrapatil.com/presentations/) on software development best practices
-
-:::
-
-::: {style="text-align: center; font-size: 1em;"}
-
-<a class="deck-icon-link" href="https://www.linkedin.com/in/indrajeet-patil-ph-d-397865174/" aria-label="LinkedIn"><span class="deck-icon deck-icon-brands-linkedin" aria-hidden="true"></span></a>
-&nbsp;&nbsp;
-<a class="deck-icon-link" href="https://github.com/IndrajeetPatil" aria-label="GitHub"><span class="deck-icon deck-icon-brands-github" aria-hidden="true"></span></a>
-&nbsp;&nbsp;
-<a class="deck-icon-link" href="mailto:patilindrajeet.science@gmail.com" aria-label="Email"><span class="deck-icon deck-icon-solid-envelope" aria-hidden="true"></span></a>
+Learn more about me and my work on [my website](https://www.indrapatil.com/), and explore [other presentations](https://www.indrapatil.com/presentations/) if you liked this one.
 
 :::
 
 
 ::: {.notes}
-Thank you for listening. The portfolio and contact links provide related presentations and ways to continue the discussion. Questions about choosing and maintaining snapshot tests are welcome.
+Thank you for listening. The links on this slide point to my website and other presentations. Questions about choosing and maintaining snapshot tests are welcome.
 :::
 
 ## Session information {.smaller}
