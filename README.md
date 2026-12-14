@@ -1,6 +1,6 @@
 # Introduction to snapshot (aka golden) testing (in R)
 
-[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/actions/workflows/build-presentation.yaml)
+[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/actions/workflows/build-presentation-r.yaml/badge.svg)](https://github.com/IndrajeetPatil/intro-to-snapshot-testing/actions/workflows/build-presentation-r.yaml)
 
 In this presentation, I introduce what snapshot testing is, why it is necessary, and its implementation in R in the `{testthat}` package and its extensions.
 
