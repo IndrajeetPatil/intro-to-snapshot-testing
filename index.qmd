@@ -29,7 +29,12 @@ format:
 execute:
   echo: true
   eval: true
-keywords: ["snapshot testing", "testthat", "shinytest2", "vdiffr", "r programming"]
+keywords:
+  - "snapshot testing"
+  - "testthat"
+  - "shinytest2"
+  - "vdiffr"
+  - "r programming"
 description-meta: "A comprehensive guide to snapshot testing in R using testthat, vdiffr, and shinytest2. Learn how to test text outputs, graphical outputs, and Shiny applications with automated testing."
 license: "CC0 1.0 Universal"
 pagetitle: "Introduction to Snapshot Testing in R"
