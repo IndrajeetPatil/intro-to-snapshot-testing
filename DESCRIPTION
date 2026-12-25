@@ -19,7 +19,7 @@ Depends:
     downlit (>= 0.4.5),
     fs (>= 2.1.0),
     ggplot2 (>= 4.0.5),
-    knitr (>= 1.52),
+    knitr (>= 1.53),
     quarto (>= 1.5.1),
     shinytest2 (>= 0.6.0),
     testthat (>= 3.3.2),
